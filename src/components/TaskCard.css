@@ -1,0 +1,16 @@
+.task-card {
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: grab;
+  transition: 0.2s;
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+}
+
+.task-card:active {
+  cursor: grabbing;
+}
